@@ -18,10 +18,12 @@ before trusting it:
 python -c "import pefile; pe=pefile.PE('ShippingPC-BmGame.exe'); pe.parse_data_directories(); print([(e.name, hex(e.VirtualAddress), e.Size) for e in pe.OPTIONAL_HEADER.DATA_DIRECTORY])"
 ```
 
-If a `.bind` section or a `IMAGE_DIRECTORY_ENTRY_SECURITY` certificate shows up, the copy is still
-SteamStub-packed: unpack your own copy with
+If a `.bind` section shows up, or the import table is stub-like (a handful of `KERNEL32` imports instead of
+the game's ~40 DLLs), the copy is still SteamStub-packed: unpack your own copy with
 [Steamless](https://github.com/atom0s/Steamless) and save the result as `game_pc/ShippingPC-BmGame.unpacked.exe`
-(or point `ASYLUM_UNPACKED_EXE` / `unpacked_exe` in `local.json` at it).
+(or point `ASYLUM_UNPACKED_EXE` / `unpacked_exe` in `local.json` at it). A leftover `SECURITY` certificate
+(Authenticode) alone does NOT mean packed: the verified SteamRIP copy carries one and still decodes to valid
+CRT startup code at its entry point with a complete import table, i.e. it is already unpacked.
 
 ## 1. Inputs
 
