@@ -6,14 +6,14 @@
    "sha256": "4dac1f5e2ac6710b7378fdce74601f616f4753e3756cb5fda63c7519cc2eb028",
    "base": "0x400000",
    "exe": true,
-   "path": "Binaries/ShippingPC-BmGame.exe",
+   "path": "ShippingPC-BmGame.exe",
    "source": "unpacked"
   },
   {
    "name": "msvcr80",
    "file": "msvcr80.dll",
-   "sha256": "TBD",
-   "base": "TBD",
+   "sha256": "a74e18c475e7853d6158ae668dcc3f6c30c7b9eb7bb2360a8b58d945c1e81fbb",
+   "base": "0x78130000",
    "exe": false,
    "path": "msvcr80.dll",
    "source": "vc80/msvcr80.dll"
@@ -21,8 +21,8 @@
   {
    "name": "msvcp80",
    "file": "msvcp80.dll",
-   "sha256": "TBD",
-   "base": "TBD",
+   "sha256": "ba5b61eb652f28cda1a80e2ee6839bd0bb043a098d0748f4817fb006b6887949",
+   "base": "0x7c420000",
    "exe": false,
    "path": "msvcp80.dll",
    "source": "vc80/msvcp80.dll"
