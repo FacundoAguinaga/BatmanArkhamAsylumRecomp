@@ -1,0 +1,31 @@
+{
+ "modules": [
+  {
+   "name": "asylum",
+   "file": "ShippingPC-BmGame.exe",
+   "sha256": "4dac1f5e2ac6710b7378fdce74601f616f4753e3756cb5fda63c7519cc2eb028",
+   "base": "0x400000",
+   "exe": true,
+   "path": "Binaries/ShippingPC-BmGame.exe",
+   "source": "unpacked"
+  },
+  {
+   "name": "msvcr80",
+   "file": "msvcr80.dll",
+   "sha256": "TBD",
+   "base": "TBD",
+   "exe": false,
+   "path": "msvcr80.dll",
+   "source": "vc80/msvcr80.dll"
+  },
+  {
+   "name": "msvcp80",
+   "file": "msvcp80.dll",
+   "sha256": "TBD",
+   "base": "TBD",
+   "exe": false,
+   "path": "msvcp80.dll",
+   "source": "vc80/msvcp80.dll"
+  }
+ ]
+}

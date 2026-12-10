@@ -1,0 +1,24 @@
+{
+  "comment": [
+    "What the shared build tools (ext/android-port-build, tools/port.py) need to know about Batman: Arkham Asylum.",
+    "library / apk: lib<library>.so in build/android/, <apk> in build/apk/.",
+    "optnone_lines: the VC8 CRT's thousands of bodies decoded from data in .text would take clang hours at -O2,",
+    "as in the port this was modelled on; limits are tuned after the first lift.",
+    "x87_slot_modules: none yet; the x87-in-locals rewrite needs this game's own proven summaries.",
+    "edition: the tag the lifter's call-protocol summary and x87 plan carry; plans of another edition are refused.",
+    "wraps: lifted bodies the game layer (android/game) wraps; direct calls reach __wrap_<name>, which calls __real_<name>.",
+    "same_unit_wraps: those of the wraps whose callers may share a translation unit with the lifted body; their calls",
+    "are rewritten to __wrap_<name> before compiling, since --wrap only redirects undefined symbols."
+  ],
+  "library": "asylum",
+  "apk": "asylum.apk",
+  "edition": "asylum",
+  "optnone_lines": {
+    "msvcr80": 3000,
+    "msvcp80": 3000
+  },
+  "optnone_default": 12000,
+  "x87_slot_modules": [],
+  "wraps": {},
+  "same_unit_wraps": []
+}

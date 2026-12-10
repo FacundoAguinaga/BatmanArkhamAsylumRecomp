@@ -1,0 +1,11 @@
+{
+  "host_manifest": "ext/android-win32-d3d9-host/dependencies-host.json",
+  "python_packages": {
+    "capstone": "5.0.7",
+    "pefile": "2024.8.26",
+    "unicorn": "2.1.4"
+  },
+  "audio_manifest": "ext/android-port-native-libs/dependencies-audio.json",
+  "dxvk_manifest": "ext/android-port-native-libs/dependencies-dxvk.json",
+  "lifter_manifest": "ext/x86-recomp-lifter/dependencies-lifter.json"
+}

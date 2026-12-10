@@ -1,0 +1,10 @@
+{
+  "_comment": "Copy to local.json (gitignored) and set only what the tools cannot find themselves. Environment variables of the same meaning win: ASYLUM_GAME_DIR, ASYLUM_UNPACKED_EXE, VC80_CRT_DIR, ASYLUM_ANALYSIS_DIR, JAVA_HOME, STEAM_HEADERS, PORT_KEYSTORE, PORT_KEY_ALIAS. The keystore password comes from PORT_KEYSTORE_PASSWORD or keystore_password_file.",
+  "game_dir": "D:/SteamLibrary/steamapps/common/Batman Arkham Asylum GOTY",
+  "unpacked_exe": "game_pc/ShippingPC-BmGame.unpacked.exe",
+  "vc80_dir": "C:/Windows/WinSxS/x86_microsoft.vc80.crt_1fc8b3b9a1e18e3b_8.0.50727.762_none_...",
+  "java_home": "C:/Program Files/Java/jdk-17",
+  "keystore": "keys/asylum-release.jks",
+  "key_alias": "release",
+  "keystore_password_file": "keys/asylum-release.password"
+}

@@ -1,0 +1,33 @@
+{
+ "schema_version": 1,
+ "main_module": "Binaries/ShippingPC-BmGame.exe",
+ "modules": [
+  {
+   "path": "Binaries/ShippingPC-BmGame.exe",
+   "size": 38758728,
+   "sha256": "4dac1f5e2ac6710b7378fdce74601f616f4753e3756cb5fda63c7519cc2eb028",
+   "machine": "0x14c",
+   "image_base": "0x400000",
+   "entry_point": "0x1a3826f",
+   "image_size": 40579072
+  },
+  {
+   "path": "msvcr80.dll",
+   "size": "TBD",
+   "sha256": "TBD",
+   "machine": "0x14c",
+   "image_base": "TBD",
+   "entry_point": "TBD",
+   "image_size": "TBD"
+  },
+  {
+   "path": "msvcp80.dll",
+   "size": "TBD",
+   "sha256": "TBD",
+   "machine": "0x14c",
+   "image_base": "TBD",
+   "entry_point": "TBD",
+   "image_size": "TBD"
+  }
+ ]
+}
